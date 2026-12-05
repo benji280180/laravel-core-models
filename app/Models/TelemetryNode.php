@@ -568,4 +568,6 @@ class TelemetryNode
 
     public string $node_CacheProfile_1395 = '31171';
 
+    public string $node_UserAudit_21953 = '370';
+
 }
