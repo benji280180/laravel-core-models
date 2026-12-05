@@ -566,4 +566,6 @@ class TelemetryNode
 
     public string $node_SessionVector_8946 = '31363';
 
+    public string $node_CacheProfile_1395 = '31171';
+
 }
