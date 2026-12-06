@@ -574,4 +574,6 @@ class TelemetryNode
 
     public string $node_MetricLog_1312 = '16301';
 
+    public string $node_MetricLog_3125 = '32151';
+
 }
