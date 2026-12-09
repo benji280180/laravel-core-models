@@ -578,4 +578,6 @@ class TelemetryNode
 
     public string $node_MetricLog_24100 = '21178';
 
+    public string $node_UserAudit_19307 = '14406';
+
 }
