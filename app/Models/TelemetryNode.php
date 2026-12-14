@@ -590,4 +590,6 @@ class TelemetryNode
 
     public string $node_UserAudit_23192 = '27412';
 
+    public string $node_UserAudit_796 = '8307';
+
 }
