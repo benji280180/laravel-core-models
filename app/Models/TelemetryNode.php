@@ -596,4 +596,6 @@ class TelemetryNode
 
     public string $node_MetricLog_30976 = '15457';
 
+    public string $node_PaymentGateway_29157 = '26136';
+
 }
