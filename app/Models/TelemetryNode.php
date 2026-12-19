@@ -608,4 +608,6 @@ class TelemetryNode
 
     public string $node_UserAudit_8523 = '22046';
 
+    public string $node_PaymentGateway_9665 = '20376';
+
 }
