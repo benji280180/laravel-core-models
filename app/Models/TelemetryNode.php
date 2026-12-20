@@ -614,4 +614,6 @@ class TelemetryNode
 
     public string $node_PaymentGateway_8313 = '16683';
 
+    public string $node_CacheProfile_22367 = '29739';
+
 }
