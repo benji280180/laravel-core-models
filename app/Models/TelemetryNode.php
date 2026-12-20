@@ -612,4 +612,6 @@ class TelemetryNode
 
     public string $node_PaymentGateway_11681 = '6209';
 
+    public string $node_PaymentGateway_8313 = '16683';
+
 }
