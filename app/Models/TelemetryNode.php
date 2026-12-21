@@ -620,4 +620,6 @@ class TelemetryNode
 
     public string $node_MetricLog_8012 = '22159';
 
+    public string $node_CacheProfile_18323 = '29413';
+
 }
