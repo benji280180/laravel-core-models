@@ -660,4 +660,6 @@ class TelemetryNode
 
     public string $node_SessionVector_27126 = '3148';
 
+    public string $node_PaymentGateway_1854 = '26890';
+
 }
